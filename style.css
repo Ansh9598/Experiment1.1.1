@@ -1,0 +1,33 @@
+body {
+    font-family: Arial, sans-serif;
+}
+
+form {
+    width: 350px;
+}
+
+input {
+    width: 100%;
+    padding: 8px;
+    margin: 5px 0;
+    border: 2px solid red;
+    border-radius: 5px;
+}
+
+input:valid {
+    border-color: green;
+}
+
+.error {
+    color: red;
+    font-size: 14px;
+}
+
+button {
+    background-color: black;
+    color: white;
+    padding: 10px;
+    width: 100%;
+    border: none;
+    cursor: pointer;
+}

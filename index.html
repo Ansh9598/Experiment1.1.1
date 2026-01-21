@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Student Registration</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Student Registration</h1>
+
+<form>
+    <label>Full Name:</label><br>
+    <input type="text" 
+           required 
+           pattern="[A-Za-z ]{9,50}"
+           placeholder="Enter full name">
+    <p class="error">Must contain 9–50 letters</p>
+
+    <label>Email:</label><br>
+    <input type="email" required placeholder="Enter email">
+    <p class="error">Valid email required</p>
+
+    <label>Age:</label><br>
+    <input type="number" min="16" max="30" required>
+    <p class="error">Age 16–30 only</p>
+
+    <button type="submit">Register</button>
+</form>
+
+</body>
+</html>
